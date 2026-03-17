@@ -1,0 +1,23 @@
+{
+  "name": "code-review-bot-server",
+  "version": "1.0.0",
+  "description": "AI-powered code review bot - backend",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "build": "cd ../client && npm install && npm run build"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "@octokit/rest": "^22.0.1",
+    "cors": "^2.8.5",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.2.1",
+    "firebase-admin": "^13.7.0",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^2.1.0",
+    "parse-diff": "^0.11.1"
+  }
+}
